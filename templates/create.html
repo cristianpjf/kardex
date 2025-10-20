@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Nuevo registro</h2>
+
+<form action="/save" method="post">
+    <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre:</label>
+        <input type="text" class="form-control" name="nombre" placeholder="escribe tu nombre">
+    </div>
+    <div class="mb-3">
+        <label for="telefono" class="form-label">Telefono:</label>
+        <input type="number" class="form-control" name="telefono" placeholder="escribe tu telefono">
+    </div>
+    <div class="mb-3">
+        <label for="fecha_nac" class="form-label">Fecha de nacimiento:</label>
+        <input type="date" class="form-control" name="fecha_nac" placeholder="escribe tu fecha de nacimiento">
+    </div>
+    <button type="submit" class="btn btn-primary">Guardar</button>
+</form>
+
+{% endblock %}
